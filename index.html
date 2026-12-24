@@ -1,0 +1,424 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>蓝天队务 · 公益救援队的微信小程序队务系统</title>
+  <meta name="description" content="面向公益救援队的微信小程序队务系统：宣传招新、队员核验、训练发布、考勤打卡、训练日历、晋级成长、捐赠公示，一套配齐。公益救援队免费部署。" />
+  <meta name="keywords" content="蓝天救援队,救援队管理,队务系统,微信小程序,志愿者管理,考勤打卡,捐赠公示" />
+  <meta name="theme-color" content="#071F3D" />
+  <meta property="og:title" content="蓝天队务 · 公益救援队的微信小程序队务系统" />
+  <meta property="og:description" content="宣传招新、队员核验、训练考勤、晋级成长、捐赠公示，一套配齐。公益救援队免费部署。" />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="assets/screenshots/admin/admin-dashboard.jpg" />
+  <link rel="icon" href="assets/img/logo-bsr.png" type="image/png" />
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body>
+
+<header class="nav" id="top">
+  <div class="wrap nav-inner">
+    <a class="brand" href="#top">
+      <img src="assets/img/logo-bsr.png" alt="" width="36" height="36" />
+      <span class="brand-text">
+        <span class="brand-name">蓝天队务</span>
+        <span class="brand-en">BLUE SKY RESCUE · TEAM OS</span>
+      </span>
+    </a>
+    <button class="nav-toggle" aria-label="打开菜单" aria-expanded="false">
+      <span></span><span></span>
+    </button>
+    <nav class="nav-links">
+      <a href="#features">能力</a>
+      <a href="#screens">界面</a>
+      <a href="#editions">版本</a>
+      <a href="#deploy">开通</a>
+      <a href="#notice">声明</a>
+      <a href="https://github.com/iOrchid/bsr-os" target="_blank" rel="noopener" class="nav-gh" aria-label="GitHub 仓库">
+        <svg viewBox="0 0 16 16" width="18" height="18" fill="currentColor" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27s1.36.09 2 .27c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8Z"/></svg>
+        <span>GitHub</span>
+      </a>
+      <a href="#apply" class="nav-cta">免费申请部署</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="hero-radar" aria-hidden="true">
+      <svg viewBox="0 0 800 800" fill="none">
+        <circle cx="400" cy="400" r="120" />
+        <circle cx="400" cy="400" r="220" />
+        <circle cx="400" cy="400" r="320" />
+        <circle cx="400" cy="400" r="398" />
+        <path d="M400 0v800M0 400h800M117 117l566 566M683 117 117 683" />
+      </svg>
+    </div>
+    <div class="wrap hero-grid">
+      <div class="hero-copy">
+        <div class="hero-tags">
+          <span class="ht ht-orange">公益</span>
+          <span class="ht">开源</span>
+          <span class="ht">免费部署</span>
+        </div>
+        <h1>把队务交给系统，<br /><em>把时间还给救援。</em></h1>
+        <p class="lead">
+          一套为公益救援队打造的微信小程序队务系统。招新宣传、队员核验、训练考勤、晋级成长、捐赠公示，一个小程序装下整支队伍的日常。
+          <strong>代码开源，部署免费，数据归队伍所有。</strong>
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#apply">免费申请部署</a>
+          <a class="btn btn-light" href="https://github.com/iOrchid/bsr-os" target="_blank" rel="noopener">查看开源仓库</a>
+        </div>
+        <ul class="hero-trust">
+          <li>不收部署费、不收服务费</li>
+          <li>微信小程序 + 管理后台</li>
+          <li>单队 / 多队两种部署</li>
+        </ul>
+      </div>
+      <div class="hero-phones" aria-hidden="true">
+        <img class="hp hp-l" src="assets/screenshots/miniapp/05-calendar.jpg" alt="" />
+        <img class="hp hp-r" src="assets/screenshots/miniapp/04-verify.jpg" alt="" />
+        <img class="hp hp-c" src="assets/screenshots/miniapp/01-home.jpg" alt="" />
+      </div>
+    </div>
+    <svg class="hero-curve" viewBox="0 0 1440 80" preserveAspectRatio="none" aria-hidden="true">
+      <path d="M0 80V40C240 0 480 0 720 20S1200 60 1440 20V80Z" fill="#fff" />
+    </svg>
+  </section>
+
+  <!-- Pledges -->
+  <section class="pledges">
+    <div class="wrap pledge-grid">
+      <article class="pledge">
+        <span class="pledge-no">01</span>
+        <h3>公益</h3>
+        <p>为公益救援队而做，不向队伍收取部署费与服务费，不在小程序内投放广告。</p>
+      </article>
+      <article class="pledge">
+        <span class="pledge-no">02</span>
+        <h3>开源</h3>
+        <p>代码公开、可审计、可自建。欢迎提交问题与改进，让更多队伍一起受益。</p>
+      </article>
+      <article class="pledge pledge-hl">
+        <span class="pledge-no">03</span>
+        <h3>免费部署</h3>
+        <p>我们协助完成部署、品牌配置与名册导入，并提供上手培训，队伍只需专注救援。</p>
+      </article>
+    </div>
+    <div class="wrap stats-line">
+      <span><b>12+</b> 核心队务模块</span>
+      <span><b>4</b> 档成长路径</span>
+      <span><b>2</b> 种部署形态</span>
+      <span><b>0</b> 元部署与服务费</span>
+    </div>
+  </section>
+
+  <!-- Journey -->
+  <section class="section">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">一名队员的完整旅程</p>
+        <h2>从第一次看见，到第一次出队</h2>
+        <p class="section-lead">每一步都有入口、有记录、有人跟进，新人不迷路，队部不漏人。</p>
+      </div>
+      <ol class="journey">
+        <li><b>01</b><h3>看见</h3><p>首页横幅、队伍介绍、出队纪实，让市民认识这支队伍。</p></li>
+        <li><b>02</b><h3>加入</h3><p>阅读队规、填写报名、跟踪进度，申请状态实时可见。</p></li>
+        <li><b>03</b><h3>核验</h3><p>姓名、编号或短码一查即知，身份真实，出示即认。</p></li>
+        <li><b>04</b><h3>训练</h3><p>训练日历一屏看全，报名、签到、时长自动累计。</p></li>
+        <li><b>05</b><h3>晋级</h3><p>新人、志愿者、预备、正式，条件清晰，进度可查。</p></li>
+        <li><b>06</b><h3>公示</h3><p>捐赠收支公开透明，每一份善意都有回音。</p></li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- Features -->
+  <section class="section section-tint" id="features">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">核心能力</p>
+        <h2>对外有形象，对内有秩序</h2>
+        <p class="section-lead">三类人群各取所需：市民看得到，队员用得顺，队部管得住。</p>
+      </div>
+      <div class="feature-cols">
+        <div class="feature-col">
+          <h3 class="col-title"><i class="dot dot-orange"></i>对外 · 宣传与公信</h3>
+          <dl class="feature-list">
+            <div><dt>品牌宣传</dt><dd>首页横幅、队伍介绍、荣誉与纪实，一页讲清这支队伍是谁。</dd></div>
+            <div><dt>招新拉新</dt><dd>加入我们全流程：队规确认、报名表、审核进度，转发即招募。</dd></div>
+            <div><dt>捐赠公示</dt><dd>善款与物资逐笔登记、按月公示，捐赠人可查可验。</dd></div>
+            <div><dt>蓝天表情包</dt><dd>队伍专属表情包，聊天里也能传播救援精神。</dd></div>
+          </dl>
+        </div>
+        <div class="feature-col">
+          <h3 class="col-title"><i class="dot dot-blue"></i>队员 · 每天都在用</h3>
+          <dl class="feature-list">
+            <div><dt>队员核验</dt><dd>姓名、代号、编号或服务证明短码，市民与合作方随时可查。</dd></div>
+            <div><dt>训练日历</dt><dd>月视图看全队安排，训练、保障、救援分色标记，一键报名。</dd></div>
+            <div><dt>考勤打卡</dt><dd>到场签到、离场签退，服务时长自动累计到个人档案。</dd></div>
+            <div><dt>晋级成长</dt><dd>四档成长路径，训练次数、技能认证、时长要求一目了然。</dd></div>
+          </dl>
+        </div>
+        <div class="feature-col">
+          <h3 class="col-title"><i class="dot dot-navy"></i>队部 · 管得清楚</h3>
+          <dl class="feature-list">
+            <div><dt>训练发布</dt><dd>秘书与教官发布训练与勤务，名额、地点、装备要求一次写清。</dd></div>
+            <div><dt>作训态势</dt><dd>报名、抽组、到岗、回执，队部大屏实时汇总。</dd></div>
+            <div><dt>装备台账</dt><dd>队装与器材入库、借还、点检到期预警，物资不再靠记忆。</dd></div>
+            <div><dt>分工权限</dt><dd>队长、秘书、教官、队员各司其职，敏感操作只给对的人。</dd></div>
+          </dl>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Miniapp gallery -->
+  <section class="section" id="screens">
+    <div class="wrap">
+      <div class="section-head section-head-row">
+        <div>
+          <p class="eyebrow">真实界面 · 小程序</p>
+          <h2>队员手机上的小程序</h2>
+          <p class="section-lead">打开微信即用，无需下载安装，老队员新队员都能上手。</p>
+        </div>
+        <div class="rail-ctrl">
+          <button class="rail-btn" data-dir="-1" aria-label="上一组">‹</button>
+          <button class="rail-btn" data-dir="1" aria-label="下一组">›</button>
+        </div>
+      </div>
+    </div>
+    <div class="rail" tabindex="0">
+      <figure><img src="assets/screenshots/miniapp/01-home.jpg" alt="首页" loading="lazy" /><figcaption><b>首页</b>招募横幅与队务资讯</figcaption></figure>
+      <figure><img src="assets/screenshots/miniapp/02-join.jpg" alt="加入我们" loading="lazy" /><figcaption><b>加入我们</b>四步成为在册志愿者</figcaption></figure>
+      <figure><img src="assets/screenshots/miniapp/03-apply.jpg" alt="入队申请" loading="lazy" /><figcaption><b>入队申请</b>身份信息一次填好</figcaption></figure>
+      <figure><img src="assets/screenshots/miniapp/04-verify.jpg" alt="队员核验" loading="lazy" /><figcaption><b>队员核验</b>姓名、编号、短码可查</figcaption></figure>
+      <figure><img src="assets/screenshots/miniapp/05-calendar.jpg" alt="训练日历" loading="lazy" /><figcaption><b>训练日历</b>训练、保障、救援分色</figcaption></figure>
+      <figure><img src="assets/screenshots/miniapp/06-about.jpg" alt="关于队伍" loading="lazy" /><figcaption><b>关于队伍</b>队训、能力与求助电话</figcaption></figure>
+      <figure><img src="assets/screenshots/miniapp/07-donation.jpg" alt="捐赠公示" loading="lazy" /><figcaption><b>捐赠公示</b>每一份心意都记在队里</figcaption></figure>
+      <figure><img src="assets/screenshots/miniapp/08-news.jpg" alt="队务资讯" loading="lazy" /><figcaption><b>队务资讯</b>救援动态与公告</figcaption></figure>
+      <figure><img src="assets/screenshots/miniapp/09-me.jpg" alt="队员中心" loading="lazy" /><figcaption><b>队员中心</b>时长、训练与待办</figcaption></figure>
+      <figure><img src="assets/screenshots/miniapp/10-stickers.jpg" alt="蓝天表情包" loading="lazy" /><figcaption><b>蓝天表情包</b>65 张专属表情，点图即发</figcaption></figure>
+    </div>
+  </section>
+
+  <!-- Admin tabs -->
+  <section class="section section-tint">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">真实界面 · 管理后台</p>
+        <h2>队部电脑上的管理后台</h2>
+        <p class="section-lead">名册、审核、训练、态势、装备、资讯，队务工作集中在一处完成。</p>
+      </div>
+      <div class="tabs" role="tablist">
+        <button class="tab is-on" role="tab" data-src="assets/screenshots/admin/admin-dashboard.jpg" data-title="工作台">工作台</button>
+        <button class="tab" role="tab" data-src="assets/screenshots/admin/admin-members.jpg" data-title="队员名册">队员名册</button>
+        <button class="tab" role="tab" data-src="assets/screenshots/admin/admin-situation.jpg" data-title="作训态势">作训态势</button>
+        <button class="tab" role="tab" data-src="assets/screenshots/admin/admin-bigscreen.jpg" data-title="态势大屏">态势大屏</button>
+        <button class="tab" role="tab" data-src="assets/screenshots/admin/admin-gear.jpg" data-title="装备台账">装备台账</button>
+        <button class="tab" role="tab" data-src="assets/screenshots/admin/admin-news.jpg" data-title="资讯管理">资讯管理</button>
+      </div>
+      <figure class="browser">
+        <div class="browser-bar"><i></i><i></i><i></i><span class="browser-url">队务管理后台 · <b id="tab-title">工作台</b></span></div>
+        <img id="tab-img" class="zoomable" src="assets/screenshots/admin/admin-dashboard.jpg" alt="管理后台" />
+      </figure>
+    </div>
+  </section>
+
+  <!-- Editions -->
+  <section class="section section-dark" id="editions">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow eyebrow-light">两种形态</p>
+        <h2>大队小队，都有合身的一套</h2>
+        <p class="section-lead">按队伍规模与人手选择，后续随时升级。</p>
+      </div>
+      <div class="editions">
+        <article class="edition">
+          <header>
+            <span class="tag">轻量版</span>
+            <h3>单支队伍，开箱即用</h3>
+            <p>适合几十到上百人的队伍，小程序内完成全部队务，无需服务器。</p>
+          </header>
+          <ul>
+            <li>宣传、招新、核验、训练、考勤、晋级、公示</li>
+            <li>队长与秘书在小程序内直接管理</li>
+            <li>换上本队队名与队徽即可上线</li>
+            <li>维护成本极低，适合志愿者自运营</li>
+          </ul>
+        </article>
+        <article class="edition edition-feature">
+          <header>
+            <span class="tag tag-orange">完整版</span>
+            <h3>多队协同，后台齐备</h3>
+            <p>适合规模较大或下设多支分队的组织，小程序与管理后台双端联动。</p>
+          </header>
+          <ul>
+            <li>包含轻量版全部能力</li>
+            <li>网页管理后台：名册、审核、态势、装备、月报</li>
+            <li>分队、专业组与多级权限</li>
+            <li>多支队伍独立空间，数据互不相通</li>
+          </ul>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Deploy -->
+  <section class="section" id="deploy">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">公益救援队免费部署</p>
+        <h2>四步上线，我们陪你走完</h2>
+        <p class="section-lead">救援队的时间应该花在训练和出队上，部署和配置交给我们。</p>
+      </div>
+      <ol class="steps">
+        <li><span>1</span><h3>提交申请</h3><p>在下方表单、邮件或小程序内留下队伍与联系人信息。</p></li>
+        <li><span>2</span><h3>沟通需求</h3><p>了解队伍规模与日常流程，推荐合适的版本。</p></li>
+        <li><span>3</span><h3>品牌配置</h3><p>换上队名、队徽、口号与求助电话，导入现有名册。</p></li>
+        <li><span>4</span><h3>上线使用</h3><p>队员扫码即用，提供使用培训与后续答疑。</p></li>
+      </ol>
+      <p class="steps-note">部署与技术协助全程免费。微信小程序认证、云资源等第三方平台费用，按平台规定由队伍以自有主体承担。</p>
+    </div>
+  </section>
+
+  <!-- Apply -->
+  <section class="section section-tint" id="apply">
+    <div class="wrap apply">
+      <div class="apply-copy">
+        <p class="eyebrow">申请开通</p>
+        <h2>为你的队伍，开通一套队务系统</h2>
+        <p class="section-lead">
+          面向公益救援队免费部署，不收部署费与服务费。无论是刚组建的新队，还是有多年历史的老队，都欢迎提交表单联系。
+        </p>
+        <p class="section-lead">
+          本项目供各救援队伍自行部署使用，代码开源透明，部署在队伍自有环境中，本项目方不持有任何队伍数据。
+        </p>
+      </div>
+
+      <form class="apply-form" id="apply-form" novalidate>
+        <div class="form-head">
+          <img src="assets/img/logo-bsr.png" alt="" width="40" height="40" />
+          <div>
+            <strong>提交开通申请</strong>
+            <span>留下对接信息，我们会尽快与你联系</span>
+          </div>
+        </div>
+        <label class="field">
+          <span>队伍名称<i>*</i></span>
+          <input name="orgName" maxlength="120" placeholder="例如：XX城市蓝天救援队" autocomplete="organization" required />
+        </label>
+        <div class="field-row">
+          <label class="field">
+            <span>联系人<i>*</i></span>
+            <input name="contactName" maxlength="60" placeholder="你的称呼" autocomplete="name" required />
+          </label>
+          <label class="field">
+            <span>所在城市</span>
+            <input name="city" maxlength="60" placeholder="例如：XX省XX市" autocomplete="address-level2" />
+          </label>
+        </div>
+        <div class="field-row">
+          <label class="field">
+            <span>手机号</span>
+            <input name="contactPhone" type="tel" inputmode="numeric" maxlength="11" placeholder="11 位手机号" autocomplete="tel" />
+          </label>
+          <label class="field">
+            <span>微信号</span>
+            <input name="contactWechat" maxlength="80" placeholder="手机号与微信号至少填一项" />
+          </label>
+        </div>
+        <label class="field">
+          <span>队伍规模</span>
+          <select name="teamSize">
+            <option value="">选择人数档位</option>
+            <option>20 - 50 人</option>
+            <option>50 - 100 人</option>
+            <option>100 - 300 人</option>
+            <option>300 - 1000 人</option>
+          </select>
+        </label>
+        <label class="field">
+          <span>补充说明</span>
+          <textarea name="message" rows="3" maxlength="500" placeholder="队伍现状或希望开通的能力"></textarea>
+        </label>
+        <input class="hp-field" name="website" tabindex="-1" autocomplete="off" aria-hidden="true" />
+        <button class="btn btn-primary btn-block" type="submit">提交申请</button>
+        <p class="form-msg" role="status" aria-live="polite"></p>
+      </form>
+    </div>
+  </section>
+
+  <!-- Notice -->
+  <section class="section notice-sec" id="notice">
+    <div class="wrap">
+      <div class="sos">
+        <div class="sos-badge">SOS</div>
+        <div>
+          <strong>本系统不是紧急求助渠道</strong>
+          <p>遇险或发现他人遇险，请立即拨打 <b>110</b>、<b>119</b>、<b>120</b>，或联系当地救援队求助电话。</p>
+        </div>
+      </div>
+      <div class="section-head notice-head">
+        <p class="eyebrow">免责声明</p>
+        <h2>使用前，请了解这些说明</h2>
+      </div>
+      <ol class="notice-list">
+        <li>
+          <h3>自行部署，不持有任何数据</h3>
+          <p>本项目供各蓝天救援队及公益救援组织自行部署使用，系统与数据均运行在各队伍自有的小程序主体、云环境或服务器中。本项目方不持有、不存储、不接触任何队伍及队员数据，数据管理与个人信息保护合规由各使用队伍自行负责。</p>
+        </li>
+        <li>
+          <h3>非官方项目与标识说明</h3>
+          <p>本项目为独立开发的公益开源队务工具，与蓝天救援官方组织及各地救援队无隶属、代理或授权关系。「蓝天救援 / Blue Sky Rescue / BSR」相关名称与标识归其权利人所有，不在开源协议授权范围内。</p>
+        </li>
+        <li>
+          <h3>纯公益，不募捐、不代收款</h3>
+          <p>本项目不以任何救援队或公益组织名义募集、代收善款或物资，不收取部署费与服务费。「捐赠公示」功能仅供各队公示其自有账目，资金往来由各队依法自行负责。</p>
+        </li>
+        <li>
+          <h3>不作为紧急救援依据</h3>
+          <p>本系统仅用于队伍日常行政、训练与考勤管理，不能替代 110、119、120 或现场救援指挥，不对任何救援行动及其结果承担责任。</p>
+        </li>
+        <li>
+          <h3>演示截图与素材声明</h3>
+          <p>本页截图中的队伍名称、人员、编号、金额与资讯均为演示内容，部分地名已做打码处理。演示素材与图片权利归原作者所有，如权利人要求删除请随时联系。</p>
+        </li>
+        <li>
+          <h3>开源按现状提供 · 第三方费用</h3>
+          <p>本项目免费开源、按现状提供，不作任何明示或默示担保。微信小程序认证、云资源、域名等第三方平台费用，按平台规定由各队伍以自有主体承担。</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+</main>
+
+<footer class="footer">
+  <div class="wrap footer-inner">
+    <div class="footer-brand">
+      <img src="assets/img/logo-bsr.png" alt="" width="36" height="36" />
+      <div>
+        <strong>蓝天队务</strong>
+        <span>守护生命，救在身边</span>
+      </div>
+    </div>
+    <p class="footer-stat" id="busuanzi_container_site_pv">
+      本站累计访问 <b id="busuanzi_value_site_pv">—</b> 次 · 访客 <b id="busuanzi_value_site_uv">—</b> 人
+    </p>
+    <p class="footer-copy">© <span id="year">2026</span> BSR Team OS · 公益开源 · <a href="https://github.com/iOrchid/bsr-os/blob/main/LICENSE" target="_blank" rel="noopener">MIT License</a></p>
+    <p class="footer-note">本项目供各救援队伍自行部署使用，本项目方不持有任何数据；与蓝天救援官方组织无隶属关系 · <a href="#notice">免责声明</a></p>
+  </div>
+</footer>
+
+<div class="lightbox" hidden>
+  <button class="lightbox-close" aria-label="关闭">×</button>
+  <img alt="" />
+</div>
+
+<script src="assets/js/main.js"></script>
+<script async src="https://busuanzi.ibruce.info/busuanzi/2.3/busuanzi.pure.mini.js"></script>
+</body>
+</html>
