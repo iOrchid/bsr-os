@@ -58,8 +58,8 @@ button, input, select, textarea { font: inherit; color: inherit; }
 }
 .nav-links .nav-cta:hover { background: var(--orange-deep); }
 .nav-gh { display: inline-flex; align-items: center; gap: 6px; }
-.nav-toggle { display: none; background: none; border: 0; width: 40px; height: 40px; cursor: pointer; }
-.nav-toggle span { display: block; height: 2px; margin: 8px 8px; background: var(--white); border-radius: 2px; transition: transform .2s; }
+.nav-toggle { display: none; background: none; border: 0; width: 40px; height: 40px; padding: 8px 6px; cursor: pointer; }
+.nav-toggle span { display: block; height: 2px; margin: 5px 0; background: var(--white); border-radius: 2px; transition: transform .2s, opacity .2s; }
 
 /* ---------- Buttons ---------- */
 .btn {
@@ -397,8 +397,9 @@ h3 { font-size: 18px; color: var(--ink); }
   .nav-links .nav-cta { text-align: center; margin-top: 8px; }
   .nav.is-open { background: var(--navy-deep); }
   .nav.is-open .nav-links { display: flex; }
-  .nav.is-open .nav-toggle span:first-child { transform: translateY(5px) rotate(45deg); }
-  .nav.is-open .nav-toggle span:last-child { transform: translateY(-5px) rotate(-45deg); }
+  .nav.is-open .nav-toggle span:nth-child(1) { transform: translateY(7px) rotate(45deg); }
+  .nav.is-open .nav-toggle span:nth-child(2) { opacity: 0; }
+  .nav.is-open .nav-toggle span:nth-child(3) { transform: translateY(-7px) rotate(-45deg); }
   .brand-en { display: none; }
   .hero { padding: 120px 0 110px; }
   .hero-phones { height: 440px; }
